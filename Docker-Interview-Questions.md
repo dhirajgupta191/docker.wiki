@@ -39,6 +39,36 @@ Docker Architecture consists of a Docker Engine which is a client-server applica
 
 The CLI uses the Docker REST API to control or interact with the Docker daemon through scripting or direct CLI commands. Many other Docker applications use the underlying API and CLI.
 
+### What is a Dockerfile?
+Docker can build images automatically by reading the instructions from a file called Dockerfile. A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. Using docker build, users can create an automated build that executes several command-line instructions in succession.
+
+The interviewer does not just expect definitions, hence explain how to use a Dockerfile which comes with experience. Have a look at this tutorial to understand how Dockerfile works.
+
+### Docker Compose
+Docker Compose is a YAML file which contains details about the services, networks, and volumes for setting up the Docker application. So, you can use Docker Compose to create separate containers, host them and get them to communicate with each other. Each container will expose a port for communicating with other containers.
+
+### What is Docker Swarm?
+Docker Swarm is native clustering for Docker. It turns a pool of Docker hosts into a single, virtual Docker host. Docker Swarm serves the standard Docker API, any tool that already communicates with a Docker daemon can use Swarm to transparently scale to multiple hosts.
+
+### What is a Docker Namespace?
+A namespace is one of the Linux features and an important concept of containers. Namespace adds a layer of isolation in containers. Docker provides various namespaces in order to stay portable and not affect the underlying host system. Few namespace types supported by Docker – PID, Mount, IPC, User, Network
+
+### What is the lifecycle of a Docker Container?
+This is one of the most popular questions asked in Docker interviews. Docker containers have the following lifecycle:
+
+* Create a container
+* Run the container
+* Pause the container(optional)
+* Un-pause the container(optional)
+* Start the container
+* Stop the container
+* Restart the container
+* Kill the container
+* Destroy the container
+
+
+
+
 
 
 
