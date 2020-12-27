@@ -21,6 +21,24 @@ Whereas in Virtualization, hypervisors provide an entire virtual machine to the 
 ### What is Docker?
 Docker is a containerization platform which packages your application and all its dependencies together in the form of containers so as to ensure that your application works seamlessly in any environment, be it development, test or production. Docker containers, wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries, etc. It wraps basically anything that can be installed on a server. This guarantees that the software will always run the same, regardless of its environment.
 
+### What is a Docker Container?
+Docker containers include the application and all of its dependencies. It shares the kernel with other containers, running as isolated processes in user space on the host operating system. Docker containers are not tied to any specific infrastructure: they run on any computer, on any infrastructure, and in any cloud. Docker containers are basically runtime instances of Docker images.
+
+### What are Docker Images?
+Docker image is the source of Docker container. In other words, Docker images are used to create containers. When a user runs a Docker image, an instance of a container is created. These docker images can be deployed to any Docker environment.
+
+### What is Docker Hub?
+Docker images create docker containers. There has to be a registry where these docker images live. This registry is Docker Hub. Users can pick up images from Docker Hub and use them to create customized images and containers. Currently, the Docker Hub is the world’s largest public repository of image containers.
+
+### Explain Docker Architecture?
+Docker Architecture consists of a Docker Engine which is a client-server application with three major components:
+
+A server which is a type of long-running program called a daemon process (the docker command).
+A REST API which specifies interfaces that programs can use to talk to the daemon and instruct it what to do.
+A command line interface (CLI) client (the docker command).
+The CLI uses the Docker REST API to control or interact with the Docker daemon through scripting or direct CLI commands. Many other Docker applications use the underlying API and CLI.
+
+
 
 
 
