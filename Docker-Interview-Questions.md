@@ -66,8 +66,8 @@ This is one of the most popular questions asked in Docker interviews. Docker con
 * Kill the container
 * Destroy the container
 
-
-
+### What is Docker Machine?
+Docker machine is a tool that lets you install Docker Engine on virtual hosts. These hosts can now be managed using the docker-machine commands. Docker machine also lets you provision Docker Swarm Clusters.
 
 
 
